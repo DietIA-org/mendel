@@ -48,7 +48,7 @@ Or use the pre-built image from `ghcr.io` as a drop-in Evolution API replacement
 ```yaml
 services:
   evolution-api:
-    image: ghcr.io/danton-org/mendel:dev
+    image: ghcr.io/dietia-org/mendel:dev
     env_file:
       - path: ./.env
         required: false
